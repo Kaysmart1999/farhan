@@ -428,7 +428,7 @@ body {
 }
 
 .card-2 {
-    top: 50%;
+    top: 15%;
     right: 10%;
     animation: float 3s ease-in-out 0.5s infinite;
 }
@@ -1191,4 +1191,5 @@ body {
     .btn-large {
         padding: 0.875rem 1.5rem;
     }
+
 }
